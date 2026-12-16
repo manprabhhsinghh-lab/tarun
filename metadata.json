@@ -1,0 +1,6 @@
+{
+  "name": "Lucky Auto Spares",
+  "description": "Trusted destination for genuine motorcycle and scooty spare parts, lubricants, and two-wheeler accessories with 25 years of industry experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
